@@ -1,0 +1,46 @@
+header {
+    text-align: center;
+    color: rgb(255, 140, 0);
+    background-color: rgb(100, 102, 65);
+}
+#library h2 {
+     color: rgb(255, 140, 0);    
+}
+.price{
+    color: #07c274;
+}
+aside{
+    background-color: rgb(255, 207, 172);
+    text-align: center;
+}
+aside h2 {
+    color: #de5d0c;
+}
+.p {
+    color: #74c20d;
+}
+footer {
+    background-color: rgb(100, 102, 65);
+    text-align: center;
+}
+footer a {
+           color: rgb(255, 140, 0);
+}
+.novels {
+     color: rgb(255, 140, 0);    
+}
+table th {
+    background-color: darkslateblue;
+}
+table .money {
+    color: #74c20d;
+}
+
+section h2 {
+    color: #726518;
+    font-size: 25px;
+}
+section p {
+     color: rgb(255, 140, 0); 
+     font-size: 20px;
+}
